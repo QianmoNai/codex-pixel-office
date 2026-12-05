@@ -1,3 +1,5 @@
+[English](VERSION.en.md) | **简体中文**
+
 # Codex Pixel Office 版本声明
 
 ## 当前版本
